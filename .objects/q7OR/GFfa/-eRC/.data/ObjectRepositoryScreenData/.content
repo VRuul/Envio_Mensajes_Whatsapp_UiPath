@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="yCoRM-s_LUSP9mYcNTApaQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" FilePath="/Applications/WhatsApp.app/Contents/MacOS/WhatsApp" Selector="&lt;wnd app='WhatsApp' role='AXWindow' title='‎WhatsApp' /&gt;" Version="V3">
+      <imageRef attrName="InformativeScreenshot" originalValue="0e7189f6e9477062804225bbd6a32e9b.jpg" xmlns="">0Fw6YS7pX6EmGtXahJ9a7dQ</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">HardwareEvents</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "‎WhatsApp",
+  "Type": "App",
+  "Id": "q7OR_YKNb0a-txQGBdrk9A",
+  "Reference": "fB_VUKn-XE-9flI713Sh7w/q7OR_YKNb0a-txQGBdrk9A",
+  "Created": "2026-10-29T01:05:47.998421Z",
+  "Updated": "2026-10-29T01:05:47.998421Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

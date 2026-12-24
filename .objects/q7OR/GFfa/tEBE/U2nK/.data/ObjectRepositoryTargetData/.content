@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Wfhv4xVGB0WHfZTKwWOMuQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="246, 56, 343, 36" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ax identifier='TokenizedSearchBar_TextView' /&gt;" Guid="f1997e0d-5fe1-4344-bd10-ea60ea9a44a0" ScopeSelectorArgument="&lt;wnd app='WhatsApp' role='AXWindow' title='‎WhatsApp' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="25f900d16239d4693fb2eb345d71f81d.jpg" xmlns="">0VS51xpKswUOONDVLEY0aLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

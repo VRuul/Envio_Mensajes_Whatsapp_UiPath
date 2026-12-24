@@ -1,0 +1,13 @@
+﻿{
+  "Name": "‎Buscar",
+  "Type": "Element",
+  "Id": "U2nK36z0m0mMCWXmJlEEzw",
+  "Reference": "fB_VUKn-XE-9flI713Sh7w/U2nK36z0m0mMCWXmJlEEzw",
+  "ParentRef": "fB_VUKn-XE-9flI713Sh7w/tEBEShCImEevZUXCgf7ZJA",
+  "Created": "2026-10-29T01:06:44.556542Z",
+  "Updated": "2026-10-29T01:06:44.556542Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

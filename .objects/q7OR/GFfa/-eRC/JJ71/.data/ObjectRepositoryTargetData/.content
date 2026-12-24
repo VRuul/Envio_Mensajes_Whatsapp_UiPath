@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Nsz_zBXIhU6mEKzQxkxcmw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="0, 153, 605, 52" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ax identifier='ChatListSearchView_ContactResult' role='AXStaticText' /&gt;" Guid="64ad1a26-2139-4b80-9e76-0603b9986c24" ScopeSelectorArgument="&lt;wnd app='WhatsApp' role='AXWindow' title='‎WhatsApp' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3c47d36f4cc40531e507733bacc253ff.jpg" xmlns="">0dVBD4JIVz0W4F1W0beTnMw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

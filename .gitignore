@@ -1,0 +1,15 @@
+# Archivos temporales y locales de UiPath
+.local/
+.storage/
+.tmh/
+.entities/
+.templates/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Excel
+~$*.xlsx
+~$*.xls

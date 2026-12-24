@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="BoZIIQzU3EyErm0Um5kSGw" Reference="fB_VUKn-XE-9flI713Sh7w/tEBEShCImEevZUXCgf7ZJA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" ContentHash="ZKEUOI7gP0-IroV4t_7QGw" Reference="fB_VUKn-XE-9flI713Sh7w/tEBEShCImEevZUXCgf7ZJA" Selector="&lt;wnd app='WhatsApp' role='AXWindow' title='‎WhatsApp' /&gt;" Version="V3">
+      <imageRef attrName="InformativeScreenshot" originalValue="6d907ad5b17b2e9fe075f00fcd90fee5.jpg" xmlns="">0X_cteBo1ok-qIWPQ7p3_SA</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">HardwareEvents</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

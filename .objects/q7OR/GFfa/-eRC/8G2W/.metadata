@@ -1,0 +1,13 @@
+﻿{
+  "Name": "‎Selector de emoji",
+  "Type": "Element",
+  "Id": "8G2WoUFYP0elYpaYHPWV-Q",
+  "Reference": "fB_VUKn-XE-9flI713Sh7w/8G2WoUFYP0elYpaYHPWV-Q",
+  "ParentRef": "fB_VUKn-XE-9flI713Sh7w/-eRCHsX7VE2S9h3Nhd_XuA",
+  "Created": "2026-10-29T01:40:06.830235Z",
+  "Updated": "2026-10-29T01:40:06.830235Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

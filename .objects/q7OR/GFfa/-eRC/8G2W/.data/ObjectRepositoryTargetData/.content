@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M0qXsDLQZkOsz7FpRqCnFg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b10c60cf-fbb7-4bfb-bec4-e39885a648ca" CvElementArea="1150, 754, 42, 41" CvType="AnyIcon" DesignTimeRectangle="1154, 756, 36, 36" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ax identifier='ChatBar_SendButton' /&gt;" Guid="dfcda865-1d90-43ce-b569-adde0b35706f" ScopeSelectorArgument="&lt;wnd app='WhatsApp' role='AXWindow' title='‎WhatsApp' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b10c60cf-fbb7-4bfb-bec4-e39885a648ca" CvElementArea="1114, 762, 24, 24" CvType="AnyIcon" DesignTimeRectangle="1114, 762, 24, 24" FuzzySelectorArgument="&lt;ax identifier='ChatBar_EmojiButton' matching:identifier='fuzzy' fuzzylevel:identifier='0.0' check:fulltext='‎Selector de emoji' /&gt;" Guid="2ffbab70-2031-47b3-9e74-2a0b0007eca6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8d565991fa722c11d1433373a982c5ef.jpg" xmlns="">0hhag9Ci_l0GgmEgqclZdKw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

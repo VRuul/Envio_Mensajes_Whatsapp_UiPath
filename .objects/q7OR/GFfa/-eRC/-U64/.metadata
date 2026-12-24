@@ -1,0 +1,13 @@
+﻿{
+  "Name": "‎Escribir mensaje",
+  "Type": "Element",
+  "Id": "-U6484k_9kOhKWML8P0rCg",
+  "Reference": "fB_VUKn-XE-9flI713Sh7w/-U6484k_9kOhKWML8P0rCg",
+  "ParentRef": "fB_VUKn-XE-9flI713Sh7w/-eRCHsX7VE2S9h3Nhd_XuA",
+  "Created": "2026-10-29T01:11:16.006164Z",
+  "Updated": "2026-10-29T01:11:16.006164Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

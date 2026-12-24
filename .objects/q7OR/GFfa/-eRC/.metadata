@@ -1,0 +1,13 @@
+﻿{
+  "Name": "‎WhatsApp(1)",
+  "Type": "Screen",
+  "Id": "-eRCHsX7VE2S9h3Nhd_XuA",
+  "Reference": "fB_VUKn-XE-9flI713Sh7w/-eRCHsX7VE2S9h3Nhd_XuA",
+  "ParentRef": "fB_VUKn-XE-9flI713Sh7w/GFfaXz0akE-MY2WKWnxqfQ",
+  "Created": "2026-10-29T01:08:16.991722Z",
+  "Updated": "2026-10-29T01:08:16.991722Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationNext.Activities, Version=26.10.4.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
